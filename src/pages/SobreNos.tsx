@@ -67,7 +67,7 @@ const timeline = [
     year: "2021",
     title: "Expansão",
     description:
-      "Ampliamos nosso catálogo e inauguramos nossa primeira filial.",
+      "Ampliamos nosso catálogo.",
   },
   {
     year: "2023",
