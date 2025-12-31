@@ -152,7 +152,7 @@ export default function Ferramenta() {
                   size="lg"
                   className="bg-accent hover:bg-accent-dark text-accent-foreground font-semibold flex-1 btn-shine"
                 >
-                  <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer">
+                  <a href="https://wa.me/5551999134363" target="_blank" rel="noopener noreferrer">
                     <MessageCircle className="mr-2 h-5 w-5" />
                     Solicitar via WhatsApp
                   </a>

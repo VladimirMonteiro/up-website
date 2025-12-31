@@ -1,6 +1,14 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Phone, Mail, MapPin, Clock, Send, MessageCircle, CheckCircle } from "lucide-react";
+import {
+  Phone,
+  Mail,
+  MapPin,
+  Clock,
+  Send,
+  MessageCircle,
+  CheckCircle,
+} from "lucide-react";
 import { Button } from "../components/ui/button";
 import { Input } from "../components/ui/input";
 import { Textarea } from "../components/ui/textarea";
@@ -17,8 +25,8 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Telefone",
-    info: "(11) 99999-9999",
-    link: "tel:+5511999999999",
+    info: "(51) 99913-4363",
+    link: "tel:+5551999134363",
   },
   {
     icon: Mail,
@@ -29,7 +37,7 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Endereço",
-    info: "Rua das Ferramentas, 123 - Centro, São Paulo - SP",
+    info: "Avenida Pres. Vargas, 3630 - Centro Esteio, Rio Grande do Sul - RS",
     link: "https://maps.google.com",
   },
   {
@@ -51,7 +59,9 @@ export default function Contato() {
     mensagem: "",
   });
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+  const handleChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+  ) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
@@ -95,7 +105,7 @@ export default function Contato() {
               Fale <span className="text-accent">Conosco</span>
             </h1>
             <p className="text-primary-foreground/80 text-lg">
-              Estamos prontos para atender você. Entre em contato para solicitar 
+              Estamos prontos para atender você. Entre em contato para solicitar
               um orçamento ou tirar suas dúvidas.
             </p>
           </motion.div>
@@ -229,14 +239,22 @@ export default function Contato() {
                       {item.link ? (
                         <a
                           href={item.link}
-                          target={item.link.startsWith("http") ? "_blank" : undefined}
-                          rel={item.link.startsWith("http") ? "noopener noreferrer" : undefined}
+                          target={
+                            item.link.startsWith("http") ? "_blank" : undefined
+                          }
+                          rel={
+                            item.link.startsWith("http")
+                              ? "noopener noreferrer"
+                              : undefined
+                          }
                           className="text-muted-foreground hover:text-accent transition-colors text-sm"
                         >
                           {item.info}
                         </a>
                       ) : (
-                        <p className="text-muted-foreground text-sm">{item.info}</p>
+                        <p className="text-muted-foreground text-sm">
+                          {item.info}
+                        </p>
                       )}
                     </div>
                   </div>
@@ -257,7 +275,8 @@ export default function Contato() {
                   </h3>
                 </div>
                 <p className="text-white/90 text-sm mb-4">
-                  Atendimento rápido e direto. Tire suas dúvidas ou solicite um orçamento.
+                  Atendimento rápido e direto. Tire suas dúvidas ou solicite um
+                  orçamento.
                 </p>
                 <Button
                   asChild
@@ -265,7 +284,7 @@ export default function Contato() {
                   className="w-full bg-white text-green-600 hover:bg-white/90 font-semibold"
                 >
                   <a
-                    href="https://wa.me/5511999999999"
+                    href="https://wa.me/5551999134363"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -291,7 +310,10 @@ export default function Contato() {
                     "Suporte técnico especializado",
                     "Preços competitivos",
                   ].map((item, index) => (
-                    <li key={index} className="flex items-center gap-2 text-sm text-muted-foreground">
+                    <li
+                      key={index}
+                      className="flex items-center gap-2 text-sm text-muted-foreground"
+                    >
                       <CheckCircle className="h-4 w-4 text-accent flex-shrink-0" />
                       {item}
                     </li>
@@ -306,7 +328,7 @@ export default function Contato() {
       {/* Map Section */}
       <section className="h-96 bg-secondary">
         <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1975940785456!2d-46.6388099!3d-23.5557714!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sSao%20Paulo%2C%20SP%2C%20Brazil!5e0!3m2!1sen!2sus!4v1704067200000!5m2!1sen!2sus"
+          src="https://www.google.com/maps?q=Av.%20Pres.%20Vargas%2C%203630%20-%20Centro%2C%20Esteio%20-%20RS%2C%2093265-000&z=16&output=embed"
           width="100%"
           height="100%"
           style={{ border: 0 }}

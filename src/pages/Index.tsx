@@ -1,6 +1,16 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ArrowRight, Shield, Clock, Wrench, Award, Phone, CheckCircle, ChevronRight, Star } from "lucide-react";
+import {
+  ArrowRight,
+  Shield,
+  Clock,
+  Wrench,
+  Award,
+  Phone,
+  CheckCircle,
+  ChevronRight,
+  Star,
+} from "lucide-react";
 import { Button } from "../components/ui/button";
 import { Layout } from "../components/Layout";
 import { categorias, getFerramentasDestaque } from "../data/ferramentas";
@@ -41,22 +51,26 @@ const diferenciais = [
   {
     icon: Shield,
     title: "Equipamentos Seguros",
-    description: "Todos os equipamentos passam por rigorosa manutenção e são certificados conforme normas de segurança.",
+    description:
+      "Todos os equipamentos passam por rigorosa manutenção e são certificados conforme normas de segurança.",
   },
   {
     icon: Clock,
     title: "Entrega Rápida",
-    description: "Entregamos em até 24h na região metropolitana. Agilidade para sua obra não parar.",
+    description:
+      "Entregamos em até 24h na região metropolitana. Agilidade para sua obra não parar.",
   },
   {
     icon: Wrench,
     title: "Suporte Técnico",
-    description: "Equipe especializada para orientação de uso e assistência durante toda a locação.",
+    description:
+      "Equipe especializada para orientação de uso e assistência durante toda a locação.",
   },
   {
     icon: Award,
     title: "Qualidade Garantida",
-    description: "Mais de 10 anos de experiência oferecendo as melhores ferramentas do mercado.",
+    description:
+      "Mais de 10 anos de experiência oferecendo as melhores ferramentas do mercado.",
   },
 ];
 
@@ -64,19 +78,22 @@ const depoimentos = [
   {
     nome: "Carlos Silva",
     empresa: "CS Construções",
-    depoimento: "Excelente atendimento e equipamentos de primeira qualidade. A Up Locações é nossa parceira há 5 anos.",
+    depoimento:
+      "Excelente atendimento e equipamentos de primeira qualidade. A Up Locações é nossa parceira há 5 anos.",
     rating: 5,
   },
   {
     nome: "Maria Santos",
     empresa: "Arquitetura MS",
-    depoimento: "Sempre encontro tudo que preciso para minhas obras. Entrega rápida e preços justos.",
+    depoimento:
+      "Sempre encontro tudo que preciso para minhas obras. Entrega rápida e preços justos.",
     rating: 5,
   },
   {
     nome: "João Pereira",
     empresa: "JP Reformas",
-    depoimento: "O suporte técnico é sensacional. Me ajudaram muito na escolha dos equipamentos certos.",
+    depoimento:
+      "O suporte técnico é sensacional. Me ajudaram muito na escolha dos equipamentos certos.",
     rating: 5,
   },
 ];
@@ -111,7 +128,9 @@ const Index = () => {
               className="inline-flex items-center gap-2 bg-accent/20 backdrop-blur-sm text-accent px-4 py-2 rounded-full mb-6"
             >
               <Award className="h-4 w-4" />
-              <span className="text-sm font-medium">+10 anos de experiência</span>
+              <span className="text-sm font-medium">
+                +7 anos de experiência
+              </span>
             </motion.div>
 
             <motion.h1
@@ -126,8 +145,9 @@ const Index = () => {
               variants={fadeInUp}
               className="text-lg md:text-xl text-primary-foreground/80 mb-8 leading-relaxed"
             >
-              Locação de equipamentos profissionais para construção civil. 
-              Betoneiras, andaimes, compactadores e muito mais com qualidade e segurança garantidas.
+              Locação de equipamentos profissionais para construção civil.
+              Betoneiras, andaimes, compactadores e muito mais com qualidade e
+              segurança garantidas.
             </motion.p>
 
             <motion.div
@@ -147,11 +167,10 @@ const Index = () => {
               <Button
                 asChild
                 size="lg"
-                variant="outline"
-                className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 font-semibold text-lg px-8"
+                className="bg-blue-600 text-white hover:bg-blue-700 font-semibold text-lg px-8 gap-2 ring-2 ring-transparent hover:ring-blue-300 transition-all"
               >
-                <Link to="/contato">
-                  <Phone className="mr-2 h-5 w-5" />
+                <Link to="/contato" className="flex items-center">
+                  <Phone className="h-5 w-5" />
                   Fale Conosco
                 </Link>
               </Button>
@@ -165,11 +184,15 @@ const Index = () => {
               {[
                 { value: "100+", label: "Equipamentos" },
                 { value: "1000+", label: "Clientes" },
-                { value: "10+", label: "Anos" },
+                { value: "7+", label: "Anos" },
               ].map((stat, index) => (
                 <div key={index} className="text-center sm:text-left">
-                  <p className="text-3xl md:text-4xl font-display font-bold text-accent">{stat.value}</p>
-                  <p className="text-primary-foreground/70 text-sm">{stat.label}</p>
+                  <p className="text-3xl md:text-4xl font-display font-bold text-accent">
+                    {stat.value}
+                  </p>
+                  <p className="text-primary-foreground/70 text-sm">
+                    {stat.label}
+                  </p>
                 </div>
               ))}
             </motion.div>
@@ -219,7 +242,8 @@ const Index = () => {
               variants={fadeInUp}
               className="text-muted-foreground mt-4 max-w-2xl mx-auto"
             >
-              Encontre a ferramenta ideal para sua obra. Temos equipamentos para todas as etapas da construção.
+              Encontre a ferramenta ideal para sua obra. Temos equipamentos para
+              todas as etapas da construção.
             </motion.p>
           </motion.div>
 
@@ -266,7 +290,11 @@ const Index = () => {
             viewport={{ once: true }}
             className="text-center mt-12"
           >
-            <Button asChild size="lg" className="bg-primary hover:bg-primary-dark">
+            <Button
+              asChild
+              size="lg"
+              className="bg-primary hover:bg-primary-dark"
+            >
               <Link to="/ferramentas">
                 Ver Todas as Ferramentas
                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -367,7 +395,10 @@ const Index = () => {
                 >
                   <div className="aspect-square overflow-hidden bg-secondary">
                     <img
-                      src={categoryImages[ferramenta.categoriaId] || "/placeholder.svg"}
+                      src={
+                        categoryImages[ferramenta.categoriaId] ||
+                        "/placeholder.svg"
+                      }
                       alt={ferramenta.nome}
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />
@@ -462,7 +493,7 @@ const Index = () => {
               Pronto para começar sua obra?
             </h2>
             <p className="text-accent-foreground/80 text-lg mb-8">
-              Entre em contato conosco e solicite um orçamento sem compromisso. 
+              Entre em contato conosco e solicite um orçamento sem compromisso.
               Nossa equipe está pronta para atender você.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -482,7 +513,11 @@ const Index = () => {
                 variant="outline"
                 className="border-accent-foreground/30 text-accent-foreground hover:bg-accent-foreground/10 font-semibold text-lg px-8"
               >
-                <a href="https://wa.me/5551999134363" target="_blank" rel="noopener noreferrer">
+                <a
+                  href="https://wa.me/5551999134363"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <Phone className="mr-2 h-5 w-5" />
                   WhatsApp
                 </a>

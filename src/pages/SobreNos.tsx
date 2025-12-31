@@ -1,5 +1,14 @@
 import { motion } from "framer-motion";
-import { Target, Eye, Heart, Award, Users, Clock, Shield, Wrench } from "lucide-react";
+import {
+  Target,
+  Eye,
+  Heart,
+  Award,
+  Users,
+  Clock,
+  Shield,
+  Wrench,
+} from "lucide-react";
 import { Layout } from "../components/Layout";
 import { Link } from "react-router-dom";
 import { Button } from "../components/ui/button";
@@ -26,12 +35,14 @@ const valores = [
   {
     icon: Shield,
     title: "Segurança",
-    description: "Priorizamos a segurança em todas as operações e equipamentos.",
+    description:
+      "Priorizamos a segurança em todas as operações e equipamentos.",
   },
   {
     icon: Award,
     title: "Qualidade",
-    description: "Oferecemos apenas equipamentos de primeira linha, sempre revisados.",
+    description:
+      "Oferecemos apenas equipamentos de primeira linha, sempre revisados.",
   },
   {
     icon: Users,
@@ -47,22 +58,25 @@ const valores = [
 
 const timeline = [
   {
-    year: "2013",
-    title: "Fundação",
-    description: "A Up Locações nasceu com a missão de democratizar o acesso a ferramentas de qualidade.",
-  },
-  {
-    year: "2016",
-    title: "Expansão",
-    description: "Ampliamos nosso catálogo e inauguramos nossa primeira filial.",
-  },
-  {
     year: "2019",
-    title: "Modernização",
-    description: "Investimos em tecnologia para melhorar a experiência do cliente.",
+    title: "Fundação",
+    description:
+      "A Up Locações nasceu com a missão de democratizar o acesso a ferramentas de qualidade.",
+  },
+  {
+    year: "2021",
+    title: "Expansão",
+    description:
+      "Ampliamos nosso catálogo e inauguramos nossa primeira filial.",
   },
   {
     year: "2023",
+    title: "Modernização",
+    description:
+      "Investimos em tecnologia para melhorar a experiência do cliente.",
+  },
+  {
+    year: "2024",
     title: "Consolidação",
     description: "Hoje somos referência em locação de ferramentas na região.",
   },
@@ -93,8 +107,9 @@ export default function SobreNos() {
               Construindo o futuro, uma ferramenta por vez
             </h1>
             <p className="text-primary-foreground/80 text-lg leading-relaxed">
-              Há mais de 10 anos, a Up Locações é sinônimo de qualidade e confiança 
-              no mercado de locação de equipamentos para construção civil.
+              Há mais de 7 anos, a Up Locações é sinônimo de qualidade e
+              confiança no mercado de locação de equipamentos para construção
+              civil.
             </p>
           </motion.div>
         </div>
@@ -117,19 +132,18 @@ export default function SobreNos() {
               </h2>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  A Up Locações nasceu em 2013 do sonho de dois engenheiros civis que 
-                  acreditavam que toda obra merece ferramentas de qualidade, independente 
-                  do seu porte.
-                </p>
-                <p>
-                  Começamos com apenas 50 equipamentos em um pequeno galpão. Hoje, contamos 
-                  com mais de 500 itens em nosso catálogo e uma equipe de 30 colaboradores 
-                  dedicados a oferecer o melhor atendimento.
-                </p>
-                <p>
-                  Nossa trajetória é marcada pelo compromisso com a segurança, qualidade 
-                  e satisfação do cliente. Cada equipamento que locamos passa por rigorosa 
-                  manutenção e inspeção antes de chegar à sua obra.
+                  A Up Locações é uma empresa que nasceu da parceria de dois
+                  amigos que juntos tem o objetivo de proporcionar ao mercado da
+                  construção da civil uma ampla variedade de equipamentos para
+                  locação. Sempre prezando pela qualidade, agilidade e pelo
+                  atendimento personalizado para atender a demanda dos clientes.
+                  Desde 2019 a Up é a parceria perfeita para sua obra, seja ela
+                  uma simples reforma ou uma obra completa. Contamos com a
+                  locação de andaimes, betoneiras, equipamentos para furação e
+                  demolição, jardinagem e limpeza e ferramentas elétricas.
+                  Também oferecemos o serviço de manutenção de betoneiras.
+                  Estamos localizados na cidade de Esteio e atendemos toda a
+                  região.
                 </p>
               </div>
             </motion.div>
@@ -148,7 +162,7 @@ export default function SobreNos() {
                 />
               </div>
               <div className="absolute -bottom-6 -left-6 bg-accent text-accent-foreground rounded-xl p-6 shadow-xl">
-                <p className="font-display text-4xl font-bold">10+</p>
+                <p className="font-display text-4xl font-bold">7+</p>
                 <p className="text-sm">Anos de experiência</p>
               </div>
             </motion.div>
@@ -177,8 +191,9 @@ export default function SobreNos() {
                 Missão
               </h3>
               <p className="text-muted-foreground leading-relaxed">
-                Fornecer equipamentos de qualidade para construção civil com excelência 
-                no atendimento, contribuindo para o sucesso de cada obra.
+                Fornecer equipamentos de qualidade para construção civil com
+                excelência no atendimento, contribuindo para o sucesso de cada
+                obra.
               </p>
             </motion.div>
 
@@ -193,8 +208,8 @@ export default function SobreNos() {
                 Visão
               </h3>
               <p className="text-muted-foreground leading-relaxed">
-                Ser a empresa líder em locação de equipamentos para construção civil, 
-                reconhecida pela qualidade e inovação em nossos serviços.
+                Ser a empresa líder em locação de equipamentos para construção
+                civil, reconhecida pela qualidade e inovação em nossos serviços.
               </p>
             </motion.div>
 
@@ -209,7 +224,7 @@ export default function SobreNos() {
                 Valores
               </h3>
               <p className="text-muted-foreground leading-relaxed">
-                Segurança, qualidade, compromisso com o cliente, ética, respeito 
+                Segurança, qualidade, compromisso com o cliente, ética, respeito
                 ao meio ambiente e valorização das pessoas.
               </p>
             </motion.div>
@@ -301,11 +316,7 @@ export default function SobreNos() {
             className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
           >
             {timeline.map((item, index) => (
-              <motion.div
-                key={index}
-                variants={fadeInUp}
-                className="relative"
-              >
+              <motion.div key={index} variants={fadeInUp} className="relative">
                 <div className="text-accent font-display text-5xl font-bold mb-4">
                   {item.year}
                 </div>
@@ -333,7 +344,8 @@ export default function SobreNos() {
               Faça parte da nossa história
             </h2>
             <p className="text-accent-foreground/80 mb-8 max-w-2xl mx-auto">
-              Entre em contato conosco e descubra como podemos ajudar no sucesso da sua obra.
+              Entre em contato conosco e descubra como podemos ajudar no sucesso
+              da sua obra.
             </p>
             <Button
               asChild

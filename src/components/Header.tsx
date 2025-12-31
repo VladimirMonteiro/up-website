@@ -1,8 +1,10 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X, Phone, Mail } from "lucide-react";
-import { Button } from "./ui/button"
+import { Button } from "./ui/button";
 import { motion, AnimatePresence } from "framer-motion";
+
+import logo from "../assets/logo_up.png";
 
 const navigation = [
   { name: "Início", href: "/" },
@@ -27,11 +29,17 @@ export function Header() {
         <div className="container-up">
           <div className="flex items-center justify-between py-2 text-sm">
             <div className="hidden sm:flex items-center gap-6">
-              <a href="tel:+5551999134363" className="flex items-center gap-2 hover:text-accent transition-colors">
+              <a
+                href="tel:+5551999134363"
+                className="flex items-center gap-2 hover:text-accent transition-colors"
+              >
                 <Phone className="h-4 w-4" />
                 (51) 99913-4363
               </a>
-              <a href="mailto:contato@uplocacoes.com.br" className="flex items-center gap-2 hover:text-accent transition-colors">
+              <a
+                href="mailto:contato@uplocacoes.com.br"
+                className="flex items-center gap-2 hover:text-accent transition-colors"
+              >
                 <Mail className="h-4 w-4" />
                 contato@uplocacoes.com.br
               </a>
@@ -50,14 +58,23 @@ export function Header() {
             {/* Logo */}
             <Link to="/" className="flex items-center gap-3">
               <div className="relative">
-                <div className="w-12 h-12 bg-gradient-to-br from-primary to-primary-dark rounded-lg flex items-center justify-center">
-                  <span className="text-primary-foreground font-display font-bold text-xl">UP</span>
+                <div className="rounded-lg bg-gradient-to-br from-primary to-primary-dark flex items-center justify-center p-1.5">
+                  <img
+                    style={{width: '80px', height: '80px'}}
+                    src={logo}
+                    alt="Logo Up Locações"
+                    className="w-10 h-10 object-contain"
+                  />
                 </div>
-                <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-accent rounded-full" />
               </div>
+
               <div className="hidden sm:block">
-                <h1 className="font-display font-bold text-xl text-primary leading-tight">Up Locações</h1>
-                <p className="text-xs text-muted-foreground">Ferramentas para Construção</p>
+                <h1 className="font-display font-bold text-xl text-primary leading-tight">
+                  Up Locações
+                </h1>
+                <p className="text-xs text-muted-foreground">
+                  Ferramentas para Construção
+                </p>
               </div>
             </Link>
 
@@ -80,10 +97,11 @@ export function Header() {
 
             {/* CTA Button */}
             <div className="hidden lg:flex items-center gap-4">
-              <Button asChild className="bg-accent hover:bg-accent-dark text-accent-foreground font-semibold btn-shine">
-                <Link to="/contato">
-                  Solicitar Orçamento
-                </Link>
+              <Button
+                asChild
+                className="bg-accent hover:bg-accent-dark text-accent-foreground font-semibold btn-shine"
+              >
+                <Link to="/contato">Solicitar Orçamento</Link>
               </Button>
             </div>
 
@@ -92,7 +110,11 @@ export function Header() {
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="lg:hidden p-2 rounded-lg bg-secondary text-foreground"
             >
-              {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+              {mobileMenuOpen ? (
+                <X className="h-6 w-6" />
+              ) : (
+                <Menu className="h-6 w-6" />
+              )}
             </button>
           </div>
         </div>
@@ -123,7 +145,10 @@ export function Header() {
                     {item.name}
                   </Link>
                 ))}
-                <Button asChild className="mt-4 bg-accent hover:bg-accent-dark text-accent-foreground font-semibold">
+                <Button
+                  asChild
+                  className="mt-4 bg-accent hover:bg-accent-dark text-accent-foreground font-semibold"
+                >
                   <Link to="/contato" onClick={() => setMobileMenuOpen(false)}>
                     Solicitar Orçamento
                   </Link>
@@ -132,11 +157,17 @@ export function Header() {
 
               {/* Mobile contact info */}
               <div className="mt-6 pt-6 border-t border-border space-y-3">
-                <a href="tel:+5511999999999" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
+                <a
+                  href="tel:+5551999134363"
+                  className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
+                >
                   <Phone className="h-4 w-4" />
-                  (11) 99999-9999
+                  (51) 99913-4363
                 </a>
-                <a href="mailto:contato@uplocacoes.com.br" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
+                <a
+                  href="mailto:contato@uplocacoes.com.br"
+                  className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
+                >
                   <Mail className="h-4 w-4" />
                   contato@uplocacoes.com.br
                 </a>
